@@ -20,12 +20,10 @@ func _ready() -> void:
 		push_error("No pickups found on player! Please add the node")
 
 func get_volume(radius) -> float:
-	radius = radius * 100
-	return ((4.0 / 3.0) * PI * pow(radius, 3)) / 100
+	return (4.0 / 3.0) * PI * pow(radius, 3.0)
 
 func get_radius(volume) -> float:
-	volume = volume * 100
-	return (pow(volume, 1.0 / 5.0) / PI / (4.0 / 3.0)) / 100;
+	return pow((3.0 * volume) / (4.0 * PI), 1.0 / 3.0)
 
 func _physics_process(_delta):
 	update_target_position()
@@ -50,10 +48,7 @@ func get_collision_aabb_volume(collision: CollisionShape3D) -> float:
 	else: return 0;
 
 func increase_collision_volume(volume: float) -> void:
-	print("------")
-	print(volume * 100)
-	print(get_radius(volume * 100))
-	collisionShape.shape.radius += get_radius(volume) * radiusIncreaseFraction;
+	collisionShape.shape.radius = get_radius(selfVolume + volume);
 	selfVolume = get_volume(collisionShape.shape.radius)
 
 func update_target_position():
@@ -76,6 +71,10 @@ func _on_body_entered(body: Node) -> void:
 		var bodyCollision = body.find_child("CollisionShape3D") as CollisionShape3D
 		if bodyCollision:
 			var targetVolume = get_collision_aabb_volume(bodyCollision)
+			print("self volume:")
+			print(selfVolume)
+			print("target volume:")
+			print(targetVolume)
 			if (selfVolume * sizeFraction) > targetVolume:
 				var model = body.get_parent();
 				var state = PhysicsServer3D.body_get_direct_state(get_rid())
