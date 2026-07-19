@@ -302,7 +302,7 @@ transform = Transform3D(0.98173636, 0, -0.19024655, 0, 1, 0, 0.19024655, 0, 0.98
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4899343, 0.80265903, -6.8394203)
 
 [node name="fence28" parent="objects" unique_id=1425360518 instance=ExtResource("33_jq2sk")]
-transform = Transform3D(0.8281818, 0, 0.5604595, 0, 1, 0, -0.5604595, 0, 0.8281818, -3.8517706, 0.80265903, -6.156992)
+transform = Transform3D(0.9879992, 0.14866348, 0.04191334, -0.1485299, 0.98888785, -0.006301002, -0.042384323, 0, 0.99910134, -4.0194817, 0.9034295, -6.156992)
 
 [node name="fence29" parent="objects" unique_id=635100983 instance=ExtResource("33_jq2sk")]
 transform = Transform3D(0.61880165, 0, 0.78554726, 0, 1, 0, -0.78554726, 0, 0.61880165, -5.8466263, 0.7499995, -0.30961442)
@@ -311,7 +311,7 @@ transform = Transform3D(0.61880165, 0, 0.78554726, 0, 1, 0, -0.78554726, 0, 0.61
 transform = Transform3D(0.6076961, 0, 0.79416966, 0, 1, 0, -0.79416966, 0, 0.6076961, -7.0424895, 0.75, -0.9139788)
 
 [node name="fence31" parent="objects" unique_id=309460166 instance=ExtResource("33_jq2sk")]
-transform = Transform3D(0.4380485, 0, 0.89895135, 0, 1, 0, -0.89895135, 0, 0.4380485, -5.6037087, 1.0006113, -4.106634)
+transform = Transform3D(0.4380485, 0, 0.89895135, 0, 1, 0, -0.89895135, 0, 0.4380485, -6.285522, 1.0006113, -4.106634)
 
 [node name="fence32" parent="objects" unique_id=1140339474 instance=ExtResource("33_jq2sk")]
 transform = Transform3D(0.63731897, 0, 0.7706001, 0, 1, 0, -0.7706001, 0, 0.63731897, -7.6129622, 0.7499995, 2.0484405)
@@ -788,7 +788,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.487463, 0.7724607, 5.9671
 transform = Transform3D(2.0540516, -0.49000677, 2.1309075, 0.30894724, 2.9594054, 0.3827173, -2.1645842, -0.042594373, 2.076719, -24.515017, 0.40574425, -12.281594)
 
 [node name="sign2" parent="objects" unique_id=1458507949 instance=ExtResource("6_facbu")]
-transform = Transform3D(-0.6511345, 0, -0.7589624, 0, 1, 0, 0.7589624, 0, -0.6511345, -5.3176384, 1.0506122, -5.0502367)
+transform = Transform3D(-0.6511345, 0, -0.7589624, 0, 1, 0, 0.7589624, 0, -0.6511345, -5.821773, 1.0506122, -4.3856053)
 
 [node name="campfire_bricks2" parent="objects" unique_id=1117088694 instance=ExtResource("37_come4")]
 transform = Transform3D(2, 0, 0, 0, 1.857, 0, 0, 0, 2.394, -37.452126, 0.6383894, -9.113521)

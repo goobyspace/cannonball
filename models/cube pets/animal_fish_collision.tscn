@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://csm6630aky4if"]
+
+[ext_resource type="PackedScene" uid="uid://dqlexkuq4qyjf" path="res://models/cube pets/animal-fish.glb" id="1_3wjxx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h4i5d"]
+size = Vector3(1.2129517, 1.2905884, 1.1287842)
+
+[node name="animal-fish2" unique_id=1769541216 instance=ExtResource("1_3wjxx")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=2006391710]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1823607051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0067443848, 0.72592163, 0.06439209)
+shape = SubResource("BoxShape3D_h4i5d")

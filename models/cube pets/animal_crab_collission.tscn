@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dut5u3l188qf0"]
+
+[ext_resource type="PackedScene" uid="uid://2sl3jld5tnvs" path="res://models/cube pets/animal-crab.glb" id="1_5dewb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g0duo"]
+size = Vector3(1.2129517, 1.2905884, 1.1287842)
+
+[node name="animal-crab2" unique_id=1498700636 instance=ExtResource("1_5dewb")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=1668467819]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1111082267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0067443848, 0.72592163, 0.06439209)
+shape = SubResource("BoxShape3D_g0duo")

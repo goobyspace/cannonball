@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bsv4pqk2bomd1"]
+
+[ext_resource type="PackedScene" uid="uid://hulu44blg2pu" path="res://models/cube pets/animal-parrot.glb" id="1_qg42p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h4i5d"]
+size = Vector3(1.2129517, 1.2905884, 1.1287842)
+
+[node name="animal-parrot2" unique_id=1989776838 instance=ExtResource("1_qg42p")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=1780851585]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=539709576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0067443848, 0.72592163, 0.06439209)
+shape = SubResource("BoxShape3D_h4i5d")

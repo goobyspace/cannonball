@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ck5r563pcwqlh"]
+
+[ext_resource type="PackedScene" uid="uid://dh2s2prebtrgq" path="res://models/cube pets/animal-deer.glb" id="1_er63b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h4i5d"]
+size = Vector3(1.2129517, 1.2905884, 1.1287842)
+
+[node name="animal-deer2" unique_id=1829438464 instance=ExtResource("1_er63b")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=1191550471]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=290258565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0067443848, 0.72592163, 0.06439209)
+shape = SubResource("BoxShape3D_h4i5d")
