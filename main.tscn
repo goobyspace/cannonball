@@ -4576,7 +4576,7 @@ rigid_body = NodePath("../../guy/RigidBody")
 layout_mode = 0
 offset_right = 426.0
 offset_bottom = 28.0
-text = "Become large enought to swallow the pirate ship!"
+text = "Become large enough to swallow the pirate ship!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
