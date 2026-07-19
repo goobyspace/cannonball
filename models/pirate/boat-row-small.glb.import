@@ -43,6 +43,9 @@ _subresources={
 "nodes": {
 "PATH:boat-row-small": {
 "generate/physics": true
+},
+"PATH:boat-row-small/paddles": {
+"generate/physics": true
 }
 }
 }
